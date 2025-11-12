@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+deepface
+tensorflow-cpu
+opencv-python-headless
+numpy
+matplotlib
+keras
+pandas
+Pillow
+tf-keras
+python-multipart
